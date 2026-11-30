@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Start a briefing — Observeri</title>
+  <meta name="description" content="Request an AI consulting briefing from Observeri. We reply within one business day.">
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/seo.js" data-seo="contact"></script>
+</head>
+<body data-page="contact">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Observeri home"><img src="assets/logo.png" alt="Observeri"></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav class="nav" id="nav" aria-label="Primary">
+        <a href="services.html" data-nav="services">Services</a>
+        <a href="industries.html" data-nav="industries">Industries</a>
+        <a href="approach.html" data-nav="approach">Approach</a>
+        <a href="insights.html" data-nav="insights">Insights</a>
+        <a href="about.html" data-nav="about">About</a>
+        <a href="team.html" data-nav="team">Team</a>
+        <a href="careers.html" data-nav="careers">Careers</a>
+        <a class="btn btn-primary" href="contact.html">Start a briefing</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Contact</p>
+        <h1>Start a briefing.</h1>
+        <p>Describe the decision. We reply within one business day with a view on fit and a proposed scope. Write to <a href="mailto:connect@observeri.com">connect@observeri.com</a> if you prefer mail.</p>
+      </div>
+    </section>
+    <section>
+      <div class="container contact-band">
+        <div>
+          <h2>What helps us answer well</h2>
+          <ul class="list">
+            <li>The decision you need, and the date it is needed</li>
+            <li>Who the sponsor is</li>
+            <li>Whether tools are already in use</li>
+            <li>The industry and the duties you already answer to</li>
+          </ul>
+          <p class="muted" style="margin-top:16px">We do not ask for confidential data, model outputs, or customer records in this form.</p>
+        </div>
+        <div>
+          <form data-form="briefings" novalidate>
+            <div class="field two">
+              <div class="field">
+                <label for="company">Company</label>
+                <input id="company" name="company" required autocomplete="organization">
+                <span class="form-error">Enter your company.</span>
+              </div>
+              <div class="field">
+                <label for="name">Name</label>
+                <input id="name" name="name" required autocomplete="name">
+                <span class="form-error">Enter your name.</span>
+              </div>
+            </div>
+            <div class="field two">
+              <div class="field">
+                <label for="email">Work email</label>
+                <input id="email" name="email" type="email" required autocomplete="email">
+                <span class="form-error">Enter a valid work email.</span>
+              </div>
+              <div class="field">
+                <label for="interest">Where should we start?</label>
+                <select id="interest" name="interest" required data-prefill="interest">
+                  <option value="">Select a focus</option>
+                  <option value="strategy">AI strategy and value</option>
+                  <option value="generative">Generative AI adoption</option>
+                  <option value="operating-model">Operating model</option>
+                  <option value="responsible">Responsible AI and regulation</option>
+                  <option value="data">Data and model readiness</option>
+                  <option value="workforce">Workforce and change</option>
+                  <option value="unsure">Not sure yet</option>
+                </select>
+                <span class="form-error">Choose a starting point.</span>
+              </div>
+            </div>
+            <div class="field">
+              <label for="message">The decision in front of you</label>
+              <textarea id="message" name="message" required></textarea>
+              <span class="form-error">Tell us the decision you need.</span>
+            </div>
+            <p class="muted" style="font-size:14px">We use this information only to respond. Read the <a href="privacy.html">privacy policy</a>.</p>
+            <button class="btn btn-primary" type="submit">Send briefing request</button>
+          </form>
+          <div class="form-success" tabindex="-1">
+            <h3>Thank you, <span data-name>there</span>.</h3>
+            <p>Your request is recorded in this browser session. This demonstration has no mail server. Email <a href="mailto:connect@observeri.com">connect@observeri.com</a> and we will reply within one business day.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand"><img class="footer-logo" src="assets/logo.png" alt=""><p>Observeri advises leadership teams on artificial intelligence: value, adoption, operating model, and governance.</p></div>
+      <div><h2>Company</h2><ul><li><a href="about.html">About</a></li><li><a href="team.html">Team</a></li><li><a href="careers.html">Careers</a></li><li><a href="approach.html">Approach</a></li></ul></div>
+      <div><h2>Advisory</h2><ul><li><a href="services.html">Services</a></li><li><a href="industries.html">Industries</a></li><li><a href="insights.html">Insights</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div><h2>Get in touch</h2><ul><li><a href="mailto:connect@observeri.com">connect@observeri.com</a></li><li><a href="privacy.html">Privacy policy</a></li><li><a href="terms.html">Terms of use</a></li></ul></div>
+    </div>
+    <div class="container legal"><span>© 2026 Observeri. AI consultancy.</span><span>Advice for leadership teams. Not a software product and not a legal opinion.</span></div>
+  </footer>
+  <aside class="cookie hidden" aria-label="Cookie preferences">
+    <h2>Your privacy choices</h2>
+    <p>We store an essential record of this choice on your device. Analytics stays off unless you allow it. Read the <a href="privacy.html">privacy policy</a>.</p>
+    <div class="cookie-actions">
+      <button class="btn btn-ghost" type="button" data-cookie="reject">Reject optional</button>
+      <button class="btn btn-primary" type="button" data-cookie="accept">Accept all</button>
+      <button class="btn btn-ghost" type="button" data-cookie="customize">Customize</button>
+    </div>
+    <div class="cookie-panel hidden">
+      <label><input type="checkbox" checked disabled> Essential</label>
+      <label><input id="analytics" type="checkbox"> Analytics</label>
+      <button class="btn btn-navy" type="button" data-cookie="save">Save choices</button>
+    </div>
+  </aside>
+  <button class="guide-toggle" type="button" aria-expanded="false" aria-controls="guide">Ask</button>
+  <section class="guide hidden" id="guide" aria-label="Engagement guide">
+    <header><strong>Observeri guide</strong><p>Short answers about how an engagement works. Not a live advisor.</p></header>
+    <div class="guide-log"><div class="bubble">Choose a question. The replies are written for this site. They do not replace a briefing.</div></div>
+    <div class="guide-prompts">
+      <button type="button" data-q="engagement">What does an engagement include?</button>
+      <button type="button" data-q="fit">Which service fits first?</button>
+      <button type="button" data-q="start">How do we start?</button>
+    </div>
+  </section>
+  <script src="js/site.js"></script>
+</body>
+</html>

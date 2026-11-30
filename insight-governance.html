@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Govern generative AI without stopping the work — Observeri</title>
+  <meta name="description" content="A practical view of governing generative AI: classification, data rules, human review, and a stop condition teams can follow.">
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/seo.js" data-seo="insight-governance"></script>
+</head>
+<body data-page="insights">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Observeri home"><img src="assets/logo.png" alt="Observeri"></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav class="nav" id="nav" aria-label="Primary">
+        <a href="services.html" data-nav="services">Services</a>
+        <a href="industries.html" data-nav="industries">Industries</a>
+        <a href="approach.html" data-nav="approach">Approach</a>
+        <a href="insights.html" data-nav="insights">Insights</a>
+        <a href="about.html" data-nav="about">About</a>
+        <a href="team.html" data-nav="team">Team</a>
+        <a href="careers.html" data-nav="careers">Careers</a>
+        <a class="btn btn-primary" href="contact.html">Start a briefing</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <article class="page-hero article">
+      <div class="container-narrow prose" data-collapse>
+        <p class="eyebrow">Responsible AI</p>
+        <h1>Govern generative AI without stopping the work</h1>
+        <p class="meta">Observeri practice note · about seven minutes</p>
+        <p>Generative AI arrives twice. First as a tool someone turns on because it is useful. Later as a policy, once a customer, a regulator, or a board member asks what the organisation allows. The gap between those moments is where confidential data leaves, and where a ban is written that nobody intends to follow.</p>
+        <p>Governance that tries to halt the work will lose. People already have the tool. Governance that only publishes principles will also lose. Nobody can follow a principle on a Thursday afternoon when a draft is due.</p>
+        <h2>Classify the use, not the brand</h2>
+        <p>A single “we use generative AI” statement is too coarse. Drafting an internal brief, answering a customer, writing code against your repositories, and screening applicants are different uses. They touch different data, create different harm, and sit under different duties, including the EU AI Act where it applies. Classification is a sentence: this use, for this purpose, with this degree of automation, under this owner.</p>
+        <h2>Four controls that are specific enough to use</h2>
+        <p>Data rules. What may be pasted, uploaded, or connected. Name the classes of information that stay inside approved tools, and the classes that do not enter a prompt at all. If the rule needs a lawyer to interpret it mid-task, rewrite it.</p>
+        <p>Human review. Say which outputs can go out as-is, which need a named person to check them, and which may inform a person but never decide. “A human in the loop” is not a control until the loop has a name and a moment.</p>
+        <p>Evaluation. Before a wider release, agree what good looks like in the workflow: accuracy against a sample the team respects, refusal behaviour on the questions you care about, and a record of failures. Repeat it when the model or the prompt pattern changes in a way that matters.</p>
+        <p>A stop condition. Quality slips, a data class shows up where it should not, or the saving you claimed does not appear. Someone has the authority to pause the use without waiting for a quarterly forum. Write that authority down.</p>
+        <h2>Do not boil the whole estate on day one</h2>
+        <p>Start with the uses already in production and the ones about to be funded. Shadow tools get a decision: bring them inside the rule, or turn them off. A perfect management system that covers imaginary future cases will be ignored by the team that is live this month.</p>
+        <p>Observeri designs this baseline with legal, risk, and the people who ship, so the control is something an operator can point to. It is readiness and operating design. It is not a legal opinion, and it is not a reason to stop useful work that can be bounded.</p>
+        <p><a href="services.html#responsible">Responsible AI and regulatory readiness</a> · <a href="insights.html">All notes</a></p>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand"><img class="footer-logo" src="assets/logo.png" alt=""><p>Observeri advises leadership teams on artificial intelligence: value, adoption, operating model, and governance.</p></div>
+      <div><h2>Company</h2><ul><li><a href="about.html">About</a></li><li><a href="team.html">Team</a></li><li><a href="careers.html">Careers</a></li><li><a href="approach.html">Approach</a></li></ul></div>
+      <div><h2>Advisory</h2><ul><li><a href="services.html">Services</a></li><li><a href="industries.html">Industries</a></li><li><a href="insights.html">Insights</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div><h2>Get in touch</h2><ul><li><a href="mailto:connect@observeri.com">connect@observeri.com</a></li><li><a href="privacy.html">Privacy policy</a></li><li><a href="terms.html">Terms of use</a></li></ul></div>
+    </div>
+    <div class="container legal"><span>© 2026 Observeri. AI consultancy.</span><span>Advice for leadership teams. Not a software product and not a legal opinion.</span></div>
+  </footer>
+  <aside class="cookie hidden" aria-label="Cookie preferences">
+    <h2>Your privacy choices</h2>
+    <p>We store an essential record of this choice on your device. Analytics stays off unless you allow it. Read the <a href="privacy.html">privacy policy</a>.</p>
+    <div class="cookie-actions">
+      <button class="btn btn-ghost" type="button" data-cookie="reject">Reject optional</button>
+      <button class="btn btn-primary" type="button" data-cookie="accept">Accept all</button>
+      <button class="btn btn-ghost" type="button" data-cookie="customize">Customize</button>
+    </div>
+    <div class="cookie-panel hidden">
+      <label><input type="checkbox" checked disabled> Essential</label>
+      <label><input id="analytics" type="checkbox"> Analytics</label>
+      <button class="btn btn-navy" type="button" data-cookie="save">Save choices</button>
+    </div>
+  </aside>
+  <button class="guide-toggle" type="button" aria-expanded="false" aria-controls="guide">Ask</button>
+  <section class="guide hidden" id="guide" aria-label="Engagement guide">
+    <header><strong>Observeri guide</strong><p>Short answers about how an engagement works. Not a live advisor.</p></header>
+    <div class="guide-log"><div class="bubble">Choose a question. The replies are written for this site. They do not replace a briefing.</div></div>
+    <div class="guide-prompts">
+      <button type="button" data-q="engagement">What does an engagement include?</button>
+      <button type="button" data-q="fit">Which service fits first?</button>
+      <button type="button" data-q="start">How do we start?</button>
+    </div>
+  </section>
+  <script src="js/site.js"></script>
+</body>
+</html>
