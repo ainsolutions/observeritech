@@ -271,7 +271,7 @@
     [...root.querySelectorAll(":scope > h2")].forEach((heading) => {
       const nodes = [];
       let next = heading.nextElementSibling;
-      while (next && next.tagName !== "H2") {
+      while (next && next.tagName !== "H2" && !next.hasAttribute("data-keep")) {
         const following = next.nextElementSibling;
         nodes.push(next);
         next = following;

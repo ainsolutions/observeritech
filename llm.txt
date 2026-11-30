@@ -1,0 +1,26 @@
+# Observeri
+
+Observeri is an AI consultancy for boards and operating teams. The site advises on where artificial intelligence creates value, how an organisation adopts it, and how it is governed once it leaves a pilot. This website is not a software product, not a model marketplace, and not a legal opinion.
+
+Contact: connect@observeri.com
+
+## Keywords
+
+Observeri, AI consultancy, AI consulting, artificial intelligence advisory, AI strategy consulting, responsible AI, AI governance consulting, generative AI adoption, AI operating model, board AI advisory, enterprise AI strategy, AI investment portfolio, AI value case, AI readiness, EU AI Act consulting, AI productivity, AI adoption, AI customer service, AI consulting services, generative AI consulting, AI centre of excellence, EU AI Act readiness, ISO 42001 consulting, ISO/IEC 42001, NIST AI RMF, ISO/IEC 23894, OECD AI Principles, AI build versus buy, AI pilot assurance, AI workforce change, AI consulting financial services, AI consulting healthcare, AI consulting energy, public sector AI advisory, retail AI consulting, professional services AI, AI consulting approach, AI engagement workflow, AI strategy sprint, AI diagnostic, AI governance cadence, AI mobilisation, AI consulting insights, generative AI governance, AI operating model design, AI vendor selection, AI business case, AI investment decision, AI use case classification, human oversight AI, responsible generative AI, AI decision rights, AI governance forum, AI advisory practice, AI consulting firm, leadership AI advice, AI consulting team, AI strategy practice, responsible AI practice, AI advisory staffing, AI consulting jobs, AI strategy consultant, responsible AI advisor, AI careers, AI consulting briefing, hire AI consultancy, AI advisory enquiry
+
+## Pages
+
+- / Home. Where AI belongs, how it is adopted, and how it is governed.
+- /services.html AI strategy, generative AI adoption, operating model, responsible AI, data readiness, pilot assurance, workforce change, build or buy.
+- /industries.html Financial services, healthcare, energy, public sector, retail, professional services.
+- /approach.html Discover, design, mobilise, govern. A decision at the end of each stage.
+- /insights.html Practice notes, not client results.
+- /insight-value-case.html Write the value case before the vendor shortlist.
+- /insight-governance.html Govern generative AI without stopping the work.
+- /insight-operating-model.html The first two quarters of an AI operating model.
+- /about.html What Observeri is, and what it is not.
+- /team.html How an engagement is staffed.
+- /careers.html Open advisory roles.
+- /contact.html Request a briefing.
+- /privacy.html Privacy policy.
+- /terms.html Terms of use.
