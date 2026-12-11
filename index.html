@@ -36,9 +36,9 @@
   <main id="main">
     <section class="hero">
       <div class="container">
-        <p class="eyebrow">AI consultancy</p>
+        <p class="eyebrow">AI consultancy and agents</p>
         <h1>Decisions for AI that the business can run</h1>
-        <p class="lede">Observeri advises boards and operating teams on where artificial intelligence creates value, how to adopt it, and how to govern it once it leaves the pilot.</p>
+        <p class="lede">Observeri advises boards and operating teams on where artificial intelligence creates value, how to adopt it, and how to govern it once it leaves the pilot. When the decision is to build, we develop the AI agents as well.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="contact.html">Start a briefing</a>
           <a class="btn btn-ghost" href="services.html">Explore services</a>
@@ -195,6 +195,7 @@
             <button type="button" data-side-item="responsible" aria-pressed="false">Responsible AI</button>
             <button type="button" data-side-item="data" aria-pressed="false">Data and model readiness</button>
             <button type="button" data-side-item="workforce" aria-pressed="false">Workforce and change</button>
+            <button type="button" data-side-item="agents" aria-pressed="false">AI agents</button>
           </div>
           <div class="side-stage">
             <p class="muted" data-side-empty>Choose a service.</p>
@@ -228,8 +229,38 @@
               <p>Roles, skills, and the process changes that make a tool part of the working day.</p>
               <p><a href="services.html#workforce">Open the service</a></p>
             </article>
+            <article data-side-panel="agents" class="hidden">
+              <h3>AI agents</h3>
+              <p>Agents built for a defined job, with the tools, data, and human decision the workflow allows.</p>
+              <p><a href="services.html#agents">Open the service</a></p>
+            </article>
           </div>
         </div>
+      </div>
+    </section>
+
+    <section class="soft" aria-labelledby="agents-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">AI agents</p>
+          <h2 id="agents-title">Consulting, and the agents that do the work.</h2>
+          <p>Advice comes first. When a use case should be built, Observeri develops the agent: one job, the tools it may call, the data it may see, and the step a person still owns.</p>
+        </div>
+        <div class="cards" data-card-fold>
+          <article class="card">
+            <h3>A job, not a chat window</h3>
+            <p>The agent is scoped to one workflow. It gathers, drafts, checks, or routes, then hands the result to the person accountable for it.</p>
+          </article>
+          <article class="card">
+            <h3>Tools, data, and a stop</h3>
+            <p>Each agent has an allow-list of systems, a rule for what it may read or write, and a condition that returns the work to a human.</p>
+          </article>
+          <article class="card">
+            <h3>Built to be run by you</h3>
+            <p>Evaluation, logging, and ownership are part of the build, so the team that keeps the agent can tell when it is still fit to use.</p>
+          </article>
+        </div>
+        <p style="margin-top:22px"><a class="btn btn-navy" href="services.html#agents">See how an agent is built</a></p>
       </div>
     </section>
 
@@ -329,11 +360,11 @@
         <div class="faq">
           <details>
             <summary>What kind of consultancy is Observeri?</summary>
-            <p>We advise on artificial intelligence as a management problem: where it creates value, how the organisation adopts it, and how it is governed. We are not a software vendor on this site, and we do not staff body-shopping engagements with no decision at the end.</p>
+            <p>We advise on artificial intelligence as a management problem: where it creates value, how the organisation adopts it, and how it is governed. Alongside that advice, we develop AI agents for the use cases that should be built. We do not staff body-shopping engagements with no decision at the end.</p>
           </details>
           <details>
             <summary>Do you build models and production systems?</summary>
-            <p>We design the use case, the evaluation, the architecture choice, and the acceptance criteria. Where a build is the right path, we help you choose and direct the team that builds it. Implementation partners can sit alongside the advisory work when you want one accountable plan.</p>
+            <p>Yes, when the decision is to build. We develop AI agents for a defined job: the task, the tools, the data boundary, and the point where a person decides. If the right path is to buy, configure, or wait, we say that before any build starts.</p>
           </details>
           <details>
             <summary>Who do you usually work with?</summary>
@@ -393,6 +424,7 @@
                   <option value="responsible">Responsible AI and regulation</option>
                   <option value="data">Data and model readiness</option>
                   <option value="workforce">Workforce and change</option>
+                  <option value="agents">AI agents</option>
                   <option value="unsure">Not sure yet</option>
                 </select>
                 <span class="form-error">Choose a starting point.</span>
@@ -408,7 +440,7 @@
           </form>
           <div class="form-success" tabindex="-1">
             <h3>Thank you, <span data-name>there</span>.</h3>
-            <p>Your briefing request is recorded in this browser session. In this demonstration there is no mail server behind the form. Email <a href="mailto:connect@observeri.com">connect@observeri.com</a> and we will reply within one business day.</p>
+            <p>Your briefing request is with the practice. We reply within one business day.</p>
           </div>
         </div>
       </div>
@@ -419,7 +451,7 @@
     <div class="container footer-grid">
       <div class="footer-brand">
         <img class="footer-logo" src="assets/logo.png" alt="">
-        <p>Observeri advises leadership teams on artificial intelligence: value, adoption, operating model, and governance.</p>
+        <p>Observeri advises leadership teams on artificial intelligence, and develops the AI agents those decisions call for.</p>
       </div>
       <div>
         <h2>Company</h2>

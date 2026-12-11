@@ -72,7 +72,12 @@
   });
 
   document.querySelectorAll("form[data-form]").forEach((form) => {
-    form.addEventListener("submit", (event) => {
+    const note = document.createElement("p");
+    note.className = "send-note";
+    note.hidden = true;
+    form.append(note);
+
+    form.addEventListener("submit", async (event) => {
       event.preventDefault();
       let valid = true;
       form.querySelectorAll("[required]").forEach((field) => {
@@ -89,17 +94,39 @@
         return;
       }
       const data = Object.fromEntries(new FormData(form).entries());
-      const key = form.dataset.form;
-      const existing = JSON.parse(sessionStorage.getItem(key) || "[]");
-      existing.push({ ...data, receivedAt: new Date().toISOString() });
-      sessionStorage.setItem(key, JSON.stringify(existing));
-      form.classList.add("hidden");
-      const success = form.parentElement.querySelector(".form-success");
-      if (success) {
-        success.classList.add("show");
-        const name = success.querySelector("[data-name]");
-        if (name) name.textContent = data.name || "there";
-        success.focus();
+      const interest = form.querySelector("[name='interest']");
+      if (interest && interest.selectedOptions && interest.selectedOptions[0]) {
+        data.interestLabel = interest.selectedOptions[0].textContent.trim();
+      }
+      const button = form.querySelector("[type='submit']");
+      const previous = button ? button.textContent : "";
+      note.hidden = true;
+      if (button) {
+        button.disabled = true;
+        button.textContent = "Sending…";
+      }
+      try {
+        const response = await fetch("/api/contact", {
+          method: "POST",
+          headers: { "content-type": "application/json" },
+          body: JSON.stringify({ form: form.dataset.form, ...data }),
+        });
+        if (!response.ok) throw new Error("send failed");
+        form.classList.add("hidden");
+        const success = form.parentElement.querySelector(".form-success");
+        if (success) {
+          success.classList.add("show");
+          const name = success.querySelector("[data-name]");
+          if (name) name.textContent = data.name || "there";
+          success.focus();
+        }
+      } catch {
+        note.textContent = "We could not send that just now. Email connect@observeri.com and we will reply within one business day.";
+        note.hidden = false;
+        if (button) {
+          button.disabled = false;
+          button.textContent = previous;
+        }
       }
     });
   });
@@ -135,7 +162,7 @@
     engagement:
       "A typical first engagement is a six-week strategy sprint: a portfolio of use cases, a value and cost view, a governance baseline, and a decision for the board on what to fund, pause, or stop.",
     fit:
-      "If leadership is still choosing where AI belongs, start with strategy. If tools are already in use without rules, start with responsible AI. If pilots cannot reach production, start with data readiness or the operating model.",
+      "If leadership is still choosing where AI belongs, start with strategy. If tools are already in use without rules, start with responsible AI. If pilots cannot reach production, start with data readiness or the operating model. If the use case should be built, start with AI agents.",
     start:
       "Use Start a briefing. Tell us the decision you need in the next quarter. We reply within one business day with a proposed scope, team shape, and whether a shorter diagnostic is enough."
   };

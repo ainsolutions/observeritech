@@ -754,6 +754,12 @@ a:focus-visible {
   display: block;
 }
 
+.send-note {
+  color: #9b2c2c;
+  font-size: 14px;
+  margin-top: 12px;
+}
+
 form.hidden {
   display: none;
 }

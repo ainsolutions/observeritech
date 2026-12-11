@@ -8,19 +8,21 @@
     "responsible AI",
     "AI governance consulting",
     "generative AI adoption",
-    "AI operating model"
+    "AI operating model",
+    "AI agent development",
+    "enterprise AI agents"
   ];
 
   var pages = {
     home: {
       title: "Observeri — AI Consultancy for Boards and Operating Teams",
-      description: "Observeri is an AI consultancy. We help leadership teams decide where artificial intelligence creates value, how to adopt it, and how to govern it in production.",
-      keywords: ["board AI advisory", "enterprise AI strategy", "AI investment portfolio", "AI value case", "AI readiness", "EU AI Act consulting", "AI productivity", "AI adoption", "AI customer service"]
+      description: "Observeri advises leadership teams on where artificial intelligence creates value, how to adopt it, and how to govern it. We also develop the AI agents those decisions call for.",
+      keywords: ["board AI advisory", "enterprise AI strategy", "AI investment portfolio", "AI value case", "AI readiness", "EU AI Act consulting", "AI productivity", "AI adoption", "AI customer service", "AI agent development", "enterprise AI agents"]
     },
     services: {
       title: "AI Consulting Services — Observeri",
-      description: "Observeri advisory services for AI strategy, generative AI adoption, operating models, responsible AI, data readiness, pilot assurance, and workforce change.",
-      keywords: ["AI consulting services", "generative AI consulting", "AI centre of excellence", "EU AI Act readiness", "ISO 42001 consulting", "AI build versus buy", "AI pilot assurance", "AI workforce change"]
+      description: "Observeri advisory services for AI strategy, generative AI adoption, operating models, responsible AI, data readiness, pilot assurance, workforce change, and AI agent development.",
+      keywords: ["AI consulting services", "generative AI consulting", "AI centre of excellence", "EU AI Act readiness", "ISO 42001 consulting", "AI build versus buy", "AI pilot assurance", "AI workforce change", "AI agent development", "custom AI agents"]
     },
     industries: {
       title: "Industries — Observeri AI Consultancy",
@@ -57,7 +59,7 @@
     },
     about: {
       title: "About — Observeri AI Consultancy",
-      description: "Observeri is an AI consultancy for leadership teams. We help organisations decide where artificial intelligence belongs and how to run it.",
+      description: "Observeri advises leadership teams on where artificial intelligence belongs, and develops the AI agents a use case needs when the decision is to build.",
       keywords: ["about Observeri", "AI advisory practice", "AI consulting firm", "leadership AI advice"]
     },
     team: {

@@ -1,0 +1,5 @@
+.git
+.DS_Store
+.wrangler
+worker.js
+wrangler.jsonc
